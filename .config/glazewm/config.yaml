@@ -154,6 +154,7 @@ window_rules:
       - window_process: { equals: 'TrGUI' }
       - window_process: { equals: 'tableau' }
         window_title: { not_regex: 'Tableau*' }
+      - window_title: { regex: 'KeePass'}
 
   - commands: ['move --workspace 7']
     match:
@@ -286,6 +287,9 @@ keybindings:
   # Terminal and Git Bash respectively.
   - commands: ['shell-exec wt']
     bindings: ['alt+enter']
+
+  - commands: ['shell-exec %ProgramFiles%/KeePass Password Safe 2/KeePass.exe']
+    bindings: ['alt+k']
 
   # Focus the next/previous active workspace defined in `workspaces` config.
   - commands: ['focus --next-active-workspace']
