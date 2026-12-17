@@ -133,3 +133,5 @@ export AWS_CA_BUNDLE='/etc/ssl/certs/ca-certificates.crt'
 
 # added by Snowflake SnowSQL installer
 export PATH=/home/emil/bin:$PATH
+
+# dbus-update-activation-environment --all > /dev/null 2>&1
